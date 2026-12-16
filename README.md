@@ -15,11 +15,7 @@ Anciennement « Adresse » (jusqu'à la version 0.5). Les réglages de l'ancienn
 
 ## Installation
 
-**Avec l'app toute prête.** Dans « Releases » du dépôt, télécharge le zip de la dernière version. Ouvre `Finder+-<version>.zip` et glisse `Finder+.app` dans `Applications`. L'app n'est pas notariée par Apple : au premier lancement, macOS refuse de
-l'ouvrir. Va alors dans Réglages Système, Confidentialité et sécurité, et clique « Ouvrir quand même » en bas.
-Une seule fois.
-
-**En la compilant.** Il faut les outils de développement d'Apple (`xcode-select --install` s'ils manquent).
+On la compile soi-même. Il faut les outils de développement d'Apple (`xcode-select --install` s'ils manquent).
 
 ```sh
 git clone https://github.com/sebastien-impulsion/finder-plus.git
